@@ -1,0 +1,31 @@
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+secrets.json
+credentials.json
+
+# Azure configuration
+.azure/
+.azureProfile
+azureProfile.json
+
+# Local environment
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Operating system
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporary files
+*.bak
+*.old
+*.swp
