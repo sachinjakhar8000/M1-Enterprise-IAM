@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# M1 Enterprise Identity \& Access Management (IAM)
 
 
@@ -298,3 +299,7 @@ The M1 Enterprise IAM project demonstrates practical implementation of identity 
 
 It provides a foundation for enterprise identity management and Azure Cloud Infrastructure administration.
 
+=======
+# M1-Enterprise-IAM
+Enterprise Identity and Access Management using Microsoft Entra ID and Azure RBAC
+>>>>>>> 172b9b7ea3dfea6c5c96b87c1c35e73c05a871df
